@@ -973,6 +973,176 @@ const OUT = [
 ];
 
 // ════════════════════════════════════════════════════
+// DADOS REAIS — NOVEMBRO (G2NetDesk - 164 registros)
+// ════════════════════════════════════════════════════
+const NOV = [
+  { cat: "Visita", fin: "SIM", h: 4.3333, ana: "Luiz" },
+  { cat: "Financeiro", fin: "SIM", h: 0.1333, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.4167, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 1.0167, ana: "Luiz" },
+  { cat: "Backup", fin: "NÃO", h: 0.0167, ana: "Pedro" },
+  { cat: "Equipamento", fin: "SIM", h: 2, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 0.3, ana: "Pedro" },
+  { cat: "Financeiro", fin: "SIM", h: 0.1667, ana: "Luiz" },
+  { cat: "Outros", fin: "SIM", h: 0.1667, ana: "Luiz" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Luiz" },
+  { cat: "Sharepoint", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Outros", fin: "SIM", h: 0.5, ana: "Luiz" },
+  { cat: "E-mail", fin: "SIM", h: 0.5, ana: "Luiz" },
+  { cat: "Windows", fin: "SIM", h: 0.3333, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0.1667, ana: "Luiz" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.3333, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 1.0333, ana: "Leonardo" },
+  { cat: "Impressora", fin: "SIM", h: 0.1667, ana: "Leonardo" },
+  { cat: "Financeiro", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Locaweb", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "Outros", fin: "SIM", h: 0.5833, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.1833, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.0167, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.1, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.6167, ana: "Leonardo" },
+  { cat: "VPN", fin: "SIM", h: 0.4333, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.7167, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Hardware", fin: "SIM", h: 0.5167, ana: "Luiz" },
+  { cat: "MS365", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.1333, ana: "Leonardo" },
+  { cat: "Impressora", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.1667, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 0.1667, ana: "Pedro" },
+  { cat: "Periférico", fin: "SIM", h: 0.6667, ana: "Luiz" },
+  { cat: "Software", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.1667, ana: "Pedro" },
+  { cat: "Financeiro", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "Financeiro", fin: "SIM", h: 0.4167, ana: "Leonardo" },
+  { cat: "Rede", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.1833, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Servidor", fin: "SIM", h: 0.3167, ana: "Leonardo" },
+  { cat: "Outros", fin: "SIM", h: 0.1667, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Outros", fin: "SIM", h: 0.0167, ana: "Hamilton" },
+  { cat: "Software", fin: "SIM", h: 0.3333, ana: "Pedro" },
+  { cat: "Financeiro", fin: "SIM", h: 0.0833, ana: "Luiz" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Luiz" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0, ana: "Hamilton" },
+  { cat: "VPN", fin: "SIM", h: 0.0167, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.6667, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.6333, ana: "Luiz" },
+  { cat: "Rede", fin: "SIM", h: 0.5, ana: "Luiz" },
+  { cat: "Software", fin: "SIM", h: 0.1333, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.2, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.3333, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 1.0167, ana: "Pedro" },
+  { cat: "Câmeras", fin: "SIM", h: 0.3833, ana: "Leonardo" },
+  { cat: "Outros", fin: "SIM", h: 0.0667, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.0833, ana: "Leonardo" },
+  { cat: "Impressora", fin: "SIM", h: 0.0333, ana: "Leonardo" },
+  { cat: "Rede", fin: "SIM", h: 0.2333, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0.1667, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.1, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.2333, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.3333, ana: "Luiz" },
+  { cat: "Migração", fin: "SIM", h: 1.05, ana: "Leonardo" },
+  { cat: "Migração", fin: "SIM", h: 2.15, ana: "Leonardo" },
+  { cat: "Migração", fin: "SIM", h: 0.2333, ana: "Leonardo" },
+  { cat: "Migração", fin: "SIM", h: 0.3333, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 0.25, ana: "Luiz" },
+  { cat: "Financeiro", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.3333, ana: "Pedro" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Software", fin: "SIM", h: 0.1, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Backup", fin: "SIM", h: 0.0333, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.0667, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 1.0167, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.3167, ana: "Leonardo" },
+  { cat: "No-IP", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "VPN", fin: "SIM", h: 0.5667, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Polaris", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0.3167, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.1333, ana: "Leonardo" },
+  { cat: "Antivirus", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 0.3333, ana: "Luiz" },
+  { cat: "Equipamento", fin: "SIM", h: 0.3333, ana: "Luiz" },
+  { cat: "Backup", fin: "SIM", h: 0.5167, ana: "Luiz" },
+  { cat: "Antivirus", fin: "SIM", h: 0.2667, ana: "Luiz" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Impressora", fin: "SIM", h: 0.15, ana: "Leonardo" },
+  { cat: "Antivirus", fin: "SIM", h: 0.8833, ana: "Hamilton" },
+  { cat: "Rede", fin: "SIM", h: 0.5167, ana: "Pedro" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Periférico", fin: "SIM", h: 0.1667, ana: "Leonardo" },
+  { cat: "Servidor", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Financeiro", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "VPN", fin: "SIM", h: 0.1, ana: "Luiz" },
+  { cat: "Equipamento", fin: "SIM", h: 0.0167, ana: "Pedro" },
+  { cat: "VPN", fin: "SIM", h: 0.0833, ana: "Luiz" },
+  { cat: "Impressora", fin: "SIM", h: 0.8, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "No-IP", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.25, ana: "Leonardo" },
+  { cat: "Sharepoint", fin: "SIM", h: 0.0833, ana: "Luiz" },
+  { cat: "MS365", fin: "SIM", h: 0.5167, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.1833, ana: "Luiz" },
+  { cat: "Checklist", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 0.0167, ana: "Luiz" },
+  { cat: "Rede", fin: "SIM", h: 0.25, ana: "Pedro" },
+  { cat: "E-mail", fin: "SIM", h: 0.0833, ana: "Luiz" },
+  { cat: "Software", fin: "SIM", h: 1.0167, ana: "Guilherme Melo" },
+  { cat: "Rede", fin: "SIM", h: 0.8167, ana: "Luiz" },
+  { cat: "E-mail", fin: "SIM", h: 0.0833, ana: "Pedro" },
+  { cat: "Provisionamento de Usuário", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "MS365", fin: "SIM", h: 0.1667, ana: "Luiz" },
+  { cat: "Checklist", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Migração", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "E-mail", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Locaweb", fin: "SIM", h: 1, ana: "Leonardo" },
+  { cat: "Backup", fin: "SIM", h: 0.5, ana: "Pedro" },
+  { cat: "Provisionamento de Usuário", fin: "SIM", h: 0.8167, ana: "Pedro" },
+  { cat: "Rede", fin: "SIM", h: 0.8833, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Polaris", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Checklist", fin: "SIM", h: 1, ana: "Pedro" },
+  { cat: "Financeiro", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Polaris", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Software", fin: "SIM", h: 0.1167, ana: "Leonardo" },
+  { cat: "MS365", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Sharepoint", fin: "SIM", h: 0.0167, ana: "Leonardo" },
+  { cat: "Inventário", fin: "SIM", h: 0.5, ana: "Leonardo" },
+  { cat: "Polaris", fin: "SIM", h: 0.0167, ana: "Leonardo" },
+  { cat: "Locaweb", fin: "SIM", h: 0.5, ana: "Guilherme Melo" },
+];
+
+// ════════════════════════════════════════════════════
 // FUNÇÕES AUXILIARES (Modificada para não quebrar nomes)
 // ════════════════════════════════════════════════════
 const sumH = (a) => +a.reduce((s, r) => s + (r.h || 0), 0).toFixed(1);
@@ -1027,14 +1197,15 @@ function monthStats(arr) {
 }
 
 // ════════════════════════════════════════════════════
-// CÁLCULOS (Julho + Agosto + Setembro + Outubro)
+// CÁLCULOS (Julho a Novembro)
 // ════════════════════════════════════════════════════
 const julStats = monthStats(JUL);
 const agoStats = monthStats(AGO);
 const setStats = monthStats(SET);
 const outStats = monthStats(OUT);
+const novStats = monthStats(NOV);
 
-const ALL = JUL.concat(AGO, SET, OUT);
+const ALL = JUL.concat(AGO, SET, OUT, NOV);
 const allStats = monthStats(ALL);
 
 const top10 = topN(allStats.cm, 10);
@@ -1054,7 +1225,7 @@ document.getElementById("kCatSub").textContent =
   (top10[0] ? top10[0][1] : 0) + " ocorrências";
 
 // ════════════════════════════════════════════════════
-// PREENCHER CARDS MENSAIS (Julho, Agosto, Setembro e Outubro)
+// PREENCHER CARDS MENSAIS (Julho a Novembro)
 // ════════════════════════════════════════════════════
 document.getElementById("jul1").textContent = julStats.total;
 document.getElementById("jul2").textContent = julStats.fin;
@@ -1088,6 +1259,14 @@ document.getElementById("out5").textContent = topKey(outStats.am);
 document.getElementById("out6").textContent = topKey(outStats.cm);
 document.getElementById("out7").textContent = "21 dias úteis"; // 22 dias úteis - feriado de 12/10
 
+document.getElementById("nov1").textContent = novStats.total;
+document.getElementById("nov2").textContent = novStats.fin;
+document.getElementById("nov3").textContent = novStats.nf;
+document.getElementById("nov4").textContent = novStats.h + "h";
+document.getElementById("nov5").textContent = topKey(novStats.am);
+document.getElementById("nov6").textContent = topKey(novStats.cm);
+document.getElementById("nov7").textContent = "19 dias úteis"; // 21 dias úteis - feriados de 02/11 e 20/11
+
 // ════════════════════════════════════════════════════
 // CHART.JS — CONFIGURAÇÕES GLOBAIS
 // ════════════════════════════════════════════════════
@@ -1100,17 +1279,18 @@ const julC = "#00aeef"; // Cor de destaque do dashboard (Ciano da G2NET)
 const agoC = "#6366f1"; // Cor de destaque para Agosto (índigo)
 const setC = "#14b8a6"; // Cor de destaque para Setembro (verde-azulado)
 const outC = "#f59e0b"; // Cor de destaque para Outubro (âmbar)
+const novC = "#ec4899"; // Cor de destaque para Novembro (rosa)
 
 // ─── VOLUME POR MÊS ──────────────────────────────
 new Chart(document.getElementById("cVolume"), {
   type: "bar",
   data: {
-    labels: ["Julho", "Agosto", "Setembro", "Outubro"],
+    labels: ["Julho", "Agosto", "Setembro", "Outubro", "Novembro"],
     datasets: [
       {
         label: "Chamados",
-        data: [julStats.total, agoStats.total, setStats.total, outStats.total],
-        backgroundColor: [julC, agoC, setC, outC],
+        data: [julStats.total, agoStats.total, setStats.total, outStats.total, novStats.total],
+        backgroundColor: [julC, agoC, setC, outC, novC],
         borderRadius: 8,
         borderSkipped: false,
       },
@@ -1131,16 +1311,17 @@ new Chart(document.getElementById("cVolume"), {
 new Chart(document.getElementById("cHoras"), {
   type: "bar",
   data: {
-    labels: ["Julho", "Agosto", "Setembro", "Outubro"],
+    labels: ["Julho", "Agosto", "Setembro", "Outubro", "Novembro"],
     datasets: [
       {
         label: "Horas",
-        data: [julStats.h, agoStats.h, setStats.h, outStats.h],
+        data: [julStats.h, agoStats.h, setStats.h, outStats.h, novStats.h],
         backgroundColor: [
           "rgba(0,174,239,.85)",
           "rgba(99,102,241,.85)",
           "rgba(20,184,166,.85)",
           "rgba(245,158,11,.85)",
+          "rgba(236,72,153,.85)",
         ],
         borderRadius: 8,
         borderSkipped: false,
@@ -1158,7 +1339,7 @@ new Chart(document.getElementById("cHoras"), {
   },
 });
 
-// ─── TOP 10 CATEGORIAS (Julho a Outubro) ──────────
+// ─── TOP 10 CATEGORIAS (Julho a Novembro) ──────────
 new Chart(document.getElementById("cCats"), {
   type: "bar",
   data: {
@@ -1196,7 +1377,7 @@ new Chart(document.getElementById("cCats"), {
   },
 });
 
-// ─── ANALISTAS — BARRAS CUSTOMIZADAS (Julho a Outubro) ─
+// ─── ANALISTAS — BARRAS CUSTOMIZADAS (Julho a Novembro) ─
 const anaDiv = document.getElementById("anaDiv");
 const anaMax = Math.max(...Object.values(allStats.am));
 const anaColors = [
@@ -1228,18 +1409,18 @@ Object.entries(allStats.am)
 new Chart(document.getElementById("cStatus"), {
   type: "bar",
   data: {
-    labels: ["Julho", "Agosto", "Setembro", "Outubro"],
+    labels: ["Julho", "Agosto", "Setembro", "Outubro", "Novembro"],
     datasets: [
       {
         label: "Finalizados",
-        data: [julStats.fin, agoStats.fin, setStats.fin, outStats.fin],
+        data: [julStats.fin, agoStats.fin, setStats.fin, outStats.fin, novStats.fin],
         backgroundColor: "#0ea5e9",
         borderRadius: 6,
         borderSkipped: false,
       },
       {
         label: "Não Finalizados",
-        data: [julStats.nf, agoStats.nf, setStats.nf, outStats.nf],
+        data: [julStats.nf, agoStats.nf, setStats.nf, outStats.nf, novStats.nf],
         backgroundColor: "#ef4444",
         borderRadius: 6,
         borderSkipped: false,
@@ -1259,7 +1440,7 @@ new Chart(document.getElementById("cStatus"), {
   },
 });
 
-// ─── PIZZA — TOP 6 CATEGORIAS (Julho a Outubro) ───
+// ─── PIZZA — TOP 6 CATEGORIAS (Julho a Novembro) ───
 const top6data = top6keys.map((k) => allStats.cm[k] || 0);
 const pizzaColors = [
   "#0284c7",
@@ -1297,7 +1478,7 @@ new Chart(document.getElementById("cPizza"), {
   },
 });
 
-// ─── COMPARATIVO MENSAL TOP 6 (Julho x Agosto x Setembro x Outubro) ───
+// ─── COMPARATIVO MENSAL TOP 6 (Julho a Novembro) ───
 new Chart(document.getElementById("cCompare"), {
   type: "bar",
   data: {
@@ -1328,6 +1509,13 @@ new Chart(document.getElementById("cCompare"), {
         label: "Outubro",
         data: top6keys.map((k) => outStats.cm[k] || 0),
         backgroundColor: outC,
+        borderRadius: 5,
+        borderSkipped: false,
+      },
+      {
+        label: "Novembro",
+        data: top6keys.map((k) => novStats.cm[k] || 0),
+        backgroundColor: novC,
         borderRadius: 5,
         borderSkipped: false,
       },
@@ -1401,6 +1589,20 @@ const topEmpresasDataOut = [
   ["Acreditando", 6],
 ];
 
+// Novembro (sem solicitantes internos: TI e Hamilton)
+const topUsersDataNov = [
+  ["Rogério Moreira (Pimentel)", 21],
+  ["Juliana Costa (Acreditando)", 9],
+  ["Moisés Oliveira (OCP)", 3],
+  ["DP (Gforma)", 3],
+  ["Tania (TGT)", 3],
+  ["Marta Freitas (Pimentel)", 3],
+  ["Karine Fernandes (Pimentel)", 3],
+  ["Livia Ohata (Pimentel)", 3],
+  ["Maria Claudia (Pimentel)", 3],
+  ["Bruno Teodoro (OCP)", 3],
+];
+
 function renderTopUsers(divId, data, color) {
   const div = document.getElementById(divId);
   if (!div) return;
@@ -1425,6 +1627,7 @@ renderTopUsers("topUsersList", topUsersData, julC);
 renderTopUsers("topUsersListAgo", topUsersDataAgo, agoC);
 renderTopUsers("topUsersListSet", topUsersDataSet, setC);
 renderTopUsers("topUsersListOut", topEmpresasDataOut, outC);
+renderTopUsers("topUsersListNov", topUsersDataNov, novC);
 
 // ─── TABELA: RANKING DE CATEGORIAS ───────────────
 (function buildTable() {
@@ -1437,6 +1640,7 @@ renderTopUsers("topUsersListOut", topEmpresasDataOut, outC);
       ago: agoStats.cm[cat] || 0,
       set: setStats.cm[cat] || 0,
       out: outStats.cm[cat] || 0,
+      nov: novStats.cm[cat] || 0,
       tot: allStats.cm[cat] || 0,
     }))
     .sort((a, b) => b.tot - a.tot); // Todas as categorias
@@ -1453,6 +1657,7 @@ renderTopUsers("topUsersListOut", topEmpresasDataOut, outC);
         <th>Agosto</th>
         <th>Setembro</th>
         <th>Outubro</th>
+        <th>Novembro</th>
         <th>Total</th>
         <th>Distribuição</th>
       </tr>
@@ -1468,6 +1673,7 @@ renderTopUsers("topUsersListOut", topEmpresasDataOut, outC);
           <td>${r.ago > 0 ? `<span class="pill ago">${r.ago}</span>` : "—"}</td>
           <td>${r.set > 0 ? `<span class="pill set">${r.set}</span>` : "—"}</td>
           <td>${r.out > 0 ? `<span class="pill out">${r.out}</span>` : "—"}</td>
+          <td>${r.nov > 0 ? `<span class="pill nov">${r.nov}</span>` : "—"}</td>
           <td style="font-weight:800;color:var(--text)">${r.tot}</td>
           <td>
             <div style="background:var(--card2);border-radius:4px;height:6px;width:120px;overflow:hidden;display:inline-block;vertical-align:middle">
